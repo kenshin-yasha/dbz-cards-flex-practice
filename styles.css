@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #000000;
+    background-color: #a56106;
 }
 
 .gallery {
@@ -22,7 +22,7 @@ body {
 .card {
     flex: 1 1 150px;  /* grow/shrink/basis */
     padding: 20px;
-    background: #f0f0f0;
+    background: rgb(249, 238, 84);
     text-align: center;
     border-radius: 8px;
 }
@@ -33,4 +33,17 @@ body {
     border-radius: 50%;
     object-fit: cover;
     margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #181463;
+}
+
+@media (max-width: 600px) {
+    .card {
+        flex: 1 1 100%;  /* full width on small screens */
+    }
 }
