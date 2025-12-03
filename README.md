@@ -27,3 +27,5 @@
 - Ordering of shrink and grow ratios
 
 - Content-size vs flex-basis vs width
+
+*I also learned align-content but this project didn't need align content to be used*
