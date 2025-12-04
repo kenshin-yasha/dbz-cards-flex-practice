@@ -1,6 +1,6 @@
-# *Learning Flexbox by making DBZ character cards*
+# **Learning Flexbox by making DBZ character cards**
 
-## *Things I learned*
+## **Things I learned**
 
 - display: flex
 
